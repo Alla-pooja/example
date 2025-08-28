@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> 
+<style>
+    body {
+        background-color: lightblue;
+    }
+</style>
+<body>
+
+ <header>
+    <h1>Welcome to My Page</h1>
+    <p>This is a simple HTML document with a light blue background.</p>
+    <nav>
+        
+            <a href="#home">Home</a>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+      
+    </nav>
+ </header>
+<main id="wer">
+   
+
+    <h2 id="demo">Hello!</h2>
+    <p>This is a paragraph in the main section.</p>
+
+    <input type="text" placeholder="Enter your name" id="nameInput">
+    <script>
+       document.getElementById("demo").innerHTML  = "Hello, World!";
+       console.log("Page loaded successfully!");//api response 
+       console.log("Name input field is ready for user input.");// innerHTml.innertext,documennt.write, alert, console.log 
+
+       // primitive string, number,bolean, null, undefined
+       //non-primitive data types: object, array, function
+
+         var name = "John Doe"; // variable declaration
+         let age = 30; // block-scoped variable
+         const pi = 3.14; // constant value
+    let p=true;
+    let hobboies = ["reading", "coding", "hiking"]; // array
+    let person = { // object
+            firstName: "John",
+            lastName: "Doe",
+            age: 30
+         };
+
+         console.log(name); // Output: John Doe
+         console.log(age); // Output: 30
+         console.log(pi); // Output: 3.14
+    
+         function greet() {
+            let age=25;
+            const pi=2.6;
+            console.log(age); // Output: 25 (block-scoped variable)
+              return "Hello, " + name;
+         }
+         console.log(pi);
+    
+         console.log(greet()); // Output: Hello, John Doe
+    
+//operators
+            let x = 10;
+            let y = 5;
+            console.log(x + y); // Output: 15 (addition)
+            console.log(x - y); // Output: 5 (subtraction)
+            console.log(x * y); // Output: 50 (multiplication)
+            console.log(x / y); // Output: 2 (division)
+            console.log(x % y); // Output: 0 (modulus)
+            console.log(x+=y)
+            console.log(x==y)
+            console.log(x===y) // strict equality
+            console.log(x!=y) // not equal
+            console.log(x!==y) // strict not equal
+            console.log(x>y) // greater than
+            console.log(x&&y)
+    
+            // conditional statements
+            if (age > 18) {
+                console.log("You are an adult.");
+            } else {
+                console.log("You are a minor.");
+            }
+    
+            // loops
+            for (let i = 0; i < hobboies.length; i++) {
+                console.log(hobboies[i]); // Output: reading, coding, hiking
+            }
+
+
+
+            //normsl function funtion without psrsmsters 
+            function exampleFunction() {
+                console.log("This is a normal function.");
+            }
+            console.log(exampleFunction()); // Output: This is a normal function.
+            function add(a, b,c) {
+                return a + b+c;
+            }
+            console.log(add(5, 10,23)); // Output: 15 (function with parameters)
+            let def=function(a, b) {
+                return a * b;
+            };
+            console.log(def(5, 10)); // Output: 50 (function expression)
+
+            // arrow function
+            const multiply = (a, b,c) => {
+                return a * b*c;
+            };
+            console.log(multiply(10, 10,0)); // Output: 50 (arrow function  //positionl parameters)
+            const square = x => x * 2; // single parameter arrow function
+            console.log(square(5)); // Output: 25 (single parameter arrow function)
+            const greetUser = (name = "Guest") => { // default parameter
+                return `Hello, ${name}!`;
+            };
+            console.log(greetUser("Alice")); // Output: Hello, Alice!
+            console.log(greetUser()); // Output: Hello, Guest! (default parameter)      
+            function user(callback) {
+                console.log("User function called.");
+               
+                let nsme="pooja";
+                callback(nsme); // passing a variable to the callback function
+
+            }
+
+
+            user(function(n){
+                console.log("Callback function called with name: " + n);
+            });
+    // event handing functions 
+            document.getElementById("nameInput").addEventListener("input", function(event) {
+                console.log("Input changed: " + event.target.value);
+            });
+            // DOM manipulation
+            const newElement = document.createElement("p");
+            newElement.textContent = "This is a new paragraph added to the DOM.";
+            document.body.appendChild(newElement); // appending the new element to the body
+
+            // JSON example
+            const jsonData = '{"name": "John", "age": 30, "city": "New York"}';
+            const parsedData = JSON.parse(jsonData);
+            console.log(parsedData.name); // Output: John
+            console.log(parsedData.age); // Output: 30
+
+    </script>
+    <footer>
+        <p>&copy; 2023 My Page. All rights reserved.</p>
+        <p>Contact: </p>
+
+    </footer>
+</main>
+
+
+</body>
+</html>
